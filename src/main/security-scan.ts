@@ -23,7 +23,9 @@ export async function scanWorkspaceSecurity(cwd: string): Promise<Finding[]> {
     } catch (failure) {
       const details = failure as NodeJS.ErrnoException & { stdout?: string }
       if (details.code === 'ENOENT')
-        throw new Error('Install Trivy (recommended) or tfsec to scan Terraform configuration.')
+        throw new Error('Install Trivy (recommended) or tfsec to scan Terraform configuration.', {
+          cause: failure
+        })
       if (!details.stdout?.trim().startsWith('{')) throw failure
       stdout = details.stdout
     }
