@@ -29,7 +29,7 @@
   },
   "devDependencies": {
     "@electron-toolkit/eslint-config-prettier": "^3.0.0",
-    "@electron-toolkit/eslint-config-ts": "^3.1.0",
+    "@electron-toolkit/eslint-config-ts": "^4.0.0",
     "@electron-toolkit/tsconfig": "^2.0.0",
     "@tailwindcss/postcss": "^4.2.4",
     "@types/dagre": "^0.7.54",
@@ -41,17 +41,17 @@
     "electron": "^45.2.3",
     "electron-builder": "^26.0.12",
     "electron-vite": "^6.0.0",
-    "eslint": "^9.39.1",
-    "eslint-plugin-react": "^7.37.5",
-    "eslint-plugin-react-hooks": "^7.0.1",
-    "eslint-plugin-react-refresh": "^0.4.24",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
     "postcss": "^8.5.10",
     "prettier": "^3.7.4",
     "react": "^19.2.1",
     "react-dom": "^19.2.1",
     "tailwindcss": "^4.2.4",
     "typescript": "^5.9.3",
-    "vite": "^8.4.6"
+    "vite": "^8.4.6",
+    "@eslint-react/eslint-plugin": "^5.30.10"
   },
   "overrides": {
     "minimatch": "^11.0.2",
